@@ -448,8 +448,6 @@ def render_sidebar_inputs(mode: str = "Regression") -> dict[str, Any]:
             key_suffix = mode.lower()
             age = st.slider("Age", min_value=18, max_value=64, value=33, step=1, key=f"age_{key_suffix}")
             bmi = st.slider("BMI", min_value=15.0, max_value=54.0, value=28.5, step=0.1, format="%.1f", key=f"bmi_{key_suffix}")
-            charges = st.number_input("Insurance Charges ($)", min_value=0.0, max_value=100000.0, value=13000.0, step=500.0, key=f"charges_{key_suffix}")
-            
             res = {
                 "age": float(age),
                 "bmi": float(bmi),
